@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Уақыт Компасы AI</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f6f1ff;
+color:#333;
+line-height:1.6
+}
+header{
+background:linear-gradient(135deg,#cdb4f6,#b9e4f5);
+padding:45px 20px;
+text-align:center;
+}
+header h1{font-size:42px;margin:0 0 10px;color:#4d3575}
+header p{font-size:19px;margin:5px}
+nav{
+background:white;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10;
+box-shadow:0 2px 10px #ddd;
+}
+nav a{
+margin:5px;
+padding:9px 14px;
+display:inline-block;
+text-decoration:none;
+color:#604b83;
+font-weight:bold;
+border-radius:20px;
+}
+nav a:hover{background:#e9dcff}
+.container{max-width:1100px;margin:auto;padding:25px}
+section{
+background:white;
+margin:25px 0;
+padding:30px;
+border-radius:22px;
+box-shadow:0 5px 20px #ddd;
+}
+h2{color:#62478c}
+h3{color:#477d82}
+.card{
+background:#f8f4ff;
+padding:20px;
+margin:15px 0;
+border-radius:16px;
+}
+button{
+border:0;
+padding:12px 20px;
+border-radius:25px;
+background:#8e70c9;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin:5px;
+}
+button:hover{opacity:.85}
+input,select{
+width:100%;
+padding:12px;
+margin:7px 0 15px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+}
+.question{
+padding:15px;
+background:#eef9fa;
+border-radius:15px;
+margin:12px 0;
+}
+.result{
+padding:20px;
+background:#fff4d8;
+border-radius:15px;
+margin-top:15px;
+font-weight:bold;
+}
+.bar{
+height:25px;
+background:#e5e5e5;
+border-radius:20px;
+overflow:hidden;
+margin-bottom:12px;
+}
+.bar span{
+display:block;
+height:100%;
+background:#78c8c8;
+width:0%;
+transition:.5s;
+}
+.task{
+padding:12px;
+margin:8px 0;
+background:#f5efff;
+border-radius:12px;
+}
+footer{
+text-align:center;
+padding:30px;
+background:#d9cdf3;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌈 Уақыт Компасы AI</h1>
+<p>Уақытыңды тиімді пайдалан — әр күніңді мәнді өткіз!</p>
+<p>Балалардың бос уақытын тиімді ұйымдастырудағы жасанды интеллект</p>
+<p>10–15 жас аралығындағы балаларға арналған цифрлық жоба</p>
+</header>
+
+<nav>
+<a href="#home">Басты бет</a>
+<a href="#about">Жоба туралы</a>
+<a href="#theory">Теория</a>
+<a href="#test">Өзін-өзі бағалау</a>
+<a href="#plan">Уақыт жоспары</a>
+<a href="#ai">AI ұсыныстары</a>
+<a href="#progress">Прогресс</a>
+<a href="#fun">Қызықты әлем</a>
+</nav>
+
+<div class="container">
+
+<section id="home">
+<h2>🏠 Басты бет</h2>
+<div class="card">
+<h3>Қош келдің!</h3>
+<p>
+«Уақыт Компасы AI» — балалардың бос уақытын тиімді ұйымдастыруға,
+пайдалы әрекеттерді таңдауға және күнделікті уақытты дұрыс жоспарлауға
+көмектесетін цифрлық жоба.
+</p>
+<p>
+Бұл веб-қосымша арқылы өз уақытыңды бағалап, жоспар құрып,
+қызығушылығыңа сәйкес ұсыныстар алып, өз прогресіңді бақылай аласың.
+</p>
+</div>
+</section>
+
+<section id="about">
+<h2>📚 Жоба туралы</h2>
+
+<div class="card">
+<h3>Зерттеу тақырыбы</h3>
+<p>Балалардың бос уақытын тиімді ұйымдастырудағы жасанды интеллект</p>
+</div>
+
+<div class="card">
+<h3>Мақсаты</h3>
+<p>
+Жасанды интеллект мүмкіндіктерін пайдалану арқылы балалардың бос уақытын
+тиімді ұйымдастыруға, пайдалы әрекеттерді таңдауға және уақытты жоспарлау
+дағдыларын дамытуға көмектесетін цифрлық құрал әзірлеу.
+</p>
+</div>
+
+<div class="card">
+<h3>Міндеттері</h3>
+<p>1. Балалардың бос уақытын тиімді ұйымдастырудың теориялық және практикалық негіздерін қарастыру.</p>
+<p>2. ЖИ мүмкіндіктерін пайдалана отырып, балалардың жасына және қызығушылығына сәйкес бос уақытты жоспарлау мен пайдалы әрекеттерді таңдауға арналған цифрлық құрал әзірлеу.</p>
+<p>3. Веб-қосымшаның мүмкіндіктерін практикалық түрде тексеріп, оның балалардың уақытты жоспарлау дағдысын дамытудағы мүмкіндігін бағалау.</p>
+</div>
+
+<div class="card">
+<h3>Зерттеу әдістері</h3>
+<p>Әдебиеттерді талдау, салыстыру, бақылау, тәжірибені жүйелеу және цифрлық құралдың мүмкіндіктерін практикалық тексеру.</p>
+</div>
+</section>
+
+<section id="theory">
+<h2>💡 Теория</h2>
+
+<div class="card">
+<h3>Бос уақыт дегеніміз не?</h3>
+<p>
+Бос уақыт — адамның оқу немесе негізгі міндеттерінен тыс өз еркімен
+пайдаланатын уақыты. Оны дұрыс ұйымдастыру баланың дамуына,
+шығармашылық қабілетіне және әлеуметтік қарым-қатынасына әсер етеді.
+</p>
+</div>
+
+<div class="card">
+<h3>Уақытты тиімді ұйымдастыру</h3>
+<p>
+Баланың күн тәртібінде оқу, демалыс, спорт, шығармашылық,
+отбасымен қарым-қатынас және жеке қызығушылықтарға уақыт бөлінуі маңызды.
+</p>
+</div>
+
+<div class="card">
+<h3>Жасанды интеллекттің мүмкіндігі</h3>
+<p>
+Жасанды интеллект адамның жасына, қызығушылығына және қажеттілігіне
+сәйкес жеке ұсыныстар жасауға көмектесе алады. Бұл жобада AI идеясы
+баланың жеке таңдауына қарай пайдалы әрекеттерді ұсыну арқылы көрсетіледі.
+</p>
+</div>
+</section>
+
+<section id="test">
+<h2>📝 Өзін-өзі бағалау</h2>
+<p>Сұрақтарға жауап беріп, өз уақытыңды ұйымдастыру деңгейіңді тексер.</p>
+
+<div class="question">
+<b>1. Күніңді алдын ала жоспарлайсың ба?</b><br>
+<input type="radio" name="q1" value="2"> Иә<br>
+<input type="radio" name="q1" value="1"> Кейде<br>
+<input type="radio" name="q1" value="0"> Жоқ
+</div>
+
+<div class="question">
+<b>2. Спортпен немесе белсенді қозғалыспен айналысасың ба?</b><br>
+<input type="radio" name="q2" value="2"> Иә<br>
+<input type="radio" name="q2" value="1"> Кейде<br>
+<input type="radio" name="q2" value="0"> Жоқ
+</div>
+
+<div class="question">
+<b>3. Телефонға кететін уақытыңды бақылайсың ба?</b><br>
+<input type="radio" name="q3" value="2"> Иә<br>
+<input type="radio" name="q3" value="1"> Кейде<br>
+<input type="radio" name="q3" value="0"> Жоқ
+</div>
+
+<div class="question">
+<b>4. Бос уақытыңда пайдалы әрекеттермен айналысасың ба?</b><br>
+<input type="radio" name="q4" value="2"> Иә<br>
+<input type="radio" name="q4" value="1"> Кейде<br>
+<input type="radio" name="q4" value="0"> Жоқ
+</div>
+
+<div class="question">
+<b>5. Демалысқа жеткілікті уақыт бөлесің бе?</b><br>
+<input type="radio" name="q5" value="2"> Иә<br>
+<input type="radio" name="q5" value="1"> Кейде<br>
+<input type="radio" name="q5" value="0"> Жоқ
+</div>
+
+<button onclick="testResult()">Нәтижені көру</button>
+<div id="testResult"></div>
+<p><small>Бұл — жеке өзін-өзі бағалау құралы. Нәтижелер ғылыми сауалнама статистикасы болып табылмайды.</small></p>
+</section>
+
+<section id="plan">
+<h2>⏰ Уақыт жоспары</h2>
+
+<label>Оқу (сағат)</label>
+<input type="number" id="study" value="2" min="0">
+
+<label>Спорт (сағат)</label>
+<input type="number" id="sport" value="1" min="0">
+
+<label>Шығармашылық (сағат)</label>
+<input type="number" id="creative" value="1" min="0">
+
+<label>Отбасы және достар (сағат)</label>
+<input type="number" id="family" value="2" min="0">
+
+<label>Телефон / экран (сағат)</label>
+<input type="number" id="screen" value="2" min="0">
+
+<label>Демалыс (сағат)</label>
+<input type="number" id="rest" value="3" min="0">
+
+<button onclick="calculateTime()">Есептеу</button>
+
+<div id="timeResult" class="result"></div>
+
+<h3>Уақыттың бөлінуі</h3>
+
+<p>Оқу</p><div class="bar"><span id="b1"></span></div>
+<p>Спорт</p><div class="bar"><span id="b2"></span></div>
+<p>Шығармашылық</p><div class="bar"><span id="b3"></span></div>
+<p>Отбасы және достар</p><div class="bar"><span id="b4"></span></div>
+<p>Телефон / экран</p><div class="bar"><span id="b5"></span></div>
+<p>Демалыс</p><div class="bar"><span id="b6"></span></div>
+
+</section>
+
+<section id="ai">
+<h2>🤖 AI ұсыныстары</h2>
+
+<label>Жасың</label>
+<select id="age">
+<option value="10">10</option>
+<option value="11">11</option>
+<option value="12">12</option>
+<option value="13">13</option>
+<option value="14">14</option>
+<option value="15">15</option>
+</select>
+
+<label>Қызығушылығың</label>
+<select id="interest">
+<option value="art">Өнер</option>
+<option value="sport">Спорт</option>
+<option value="book">Кітап</option>
+<option value="music">Музыка</option>
+<option value="creative">Шығармашылық</option>
+<option value="social">Қарым-қатынас</option>
+</select>
+
+<button onclick="recommend()">Маған ұсыныс бер</button>
+
+<div id="recommendation" class="result"></div>
+</section>
+
+<section id="progress">
+<h2>📈 Прогресс</h2>
+
+<p>Күнделікті тапсырмаларды орындаған сайын белгі қой.</p>
+
+<div class="task">
+<input type="checkbox" class="taskCheck"> 20 минут кітап оқу
+</div>
+
+<div class="task">
+<input type="checkbox" class="taskCheck"> 30 минут спортпен айналысу
+</div>
+
+<div class="task">
+<input type="checkbox" class="taskCheck"> 30 минут шығармашылықпен айналысу
+</div>
+
+<div class="task">
+<input type="checkbox" class="taskCheck"> Отбасымен уақыт өткізу
+</div>
+
+<div class="task">
+<input type="checkbox" class="taskCheck"> Экран уақытын бақылау
+</div>
+
+<button onclick="progress()">Прогресті есептеу</button>
+
+<div id="progressResult" class="result"></div>
+</section>
+
+<section id="fun">
+<h2>🎮 Қызықты әлем</h2>
+
+<div class="card">
+<h3>🧩 Логикалық сұрақ</h3>
+<p>Бір бөлмеде 3 шам және сыртында 3 қосқыш бар. Қай қосқыш қай шамға тиесілі екенін қалай анықтауға болады?</p>
+<button onclick="showAnswer()">Жауабын көру</button>
+<p id="answer"></p>
+</div>
+
+<div class="card">
+<h3>🎨 Шығармашылық</h3>
+<p>Өзіңнің идеалды бір күніңді сурет немесе қысқа әңгіме арқылы бейнеле.</p>
+</div>
+
+<div class="card">
+<h3>🏇 Ұлттық ойын</h3>
+<p>Асық ату, тоғызқұмалақ, көкпар сияқты ұлттық ойындар баланың белсенділігі мен ойлау қабілетін дамытуға көмектеседі.</p>
+</div>
+
+<div class="card">
+<h3>🎵 Музыка</h3>
+<p>Домбыра күйлерін тыңдап, өзіңе ұнаған күй туралы қысқаша ақпарат ізде.</p>
+</div>
+</section>
+
+<section>
+<h2>📌 Жобаның күтілетін нәтижесі</h2>
+<p>
+Веб-қосымша балалардың бос уақытын жоспарлауына, пайдалы әрекеттерді
+таңдауына, өз уақытын бағалауына және күнделікті прогресін бақылауына
+мүмкіндік береді.
+</p>
+</section>
+
+</div>
+
+<footer>
+<p>«Уақыт Компасы AI»</p>
+<p>Балалардың бос уақытын тиімді ұйымдастырудағы жасанды интеллект</p>
+</footer>
+
+<script>
+
+function testResult(){
+let total=0;
+for(let i=1;i<=5;i++){
+let q=document.querySelector('input[name="q'+i+'"]:checked');
+if(q) total+=Number(q.value);
+}
+let text="";
+if(total>=8){
+text="🌟 Өте жақсы! Сен уақытыңды тиімді ұйымдастыра аласың.";
+}else if(total>=5){
+text="👍 Жақсы! Бірақ уақытты жоспарлауды әлі де жақсартуға болады.";
+}else{
+text="💡 Уақыт жоспарын жасап, оқу, спорт, шығармашылық және демалысқа жеке уақыт бөлуге тырыс.";
+}
+document.getElementById("testResult").innerHTML=
+'<div class="result">Ұпай: '+total+'/10<br>'+text+'</div>';
+}
+
+function calculateTime(){
+let values=[
+Number(document.getElementById("study").value),
+Number(document.getElementById("sport").value),
+Number(document.getElementById("creative").value),
+Number(document.getElementById("family").value),
+Number(document.getElementById("screen").value),
+Number(document.getElementById("rest").value)
+];
+
+let total=values.reduce((a,b)=>a+b,0);
+
+document.getElementById("timeResult").innerHTML=
+"Жалпы жоспарланған уақыт: "+total+" сағат";
+
+for(let i=0;i<6;i++){
+let percent=total>0?(values[i]/total*100):0;
+document.getElementById("b"+(i+1)).style.width=percent+"%";
+}
+}
+
+function recommend(){
+
+let interest=document.getElementById("interest").value;
+let age=document.getElementById("age").value;
+
+let recommendations={
+art:"Сурет салу, қолөнер жасау немесе музейдегі өнер туындыларын зерттеп көр.",
+sport:"Жеңіл жаттығу, жүгіру, велосипед тебу немесе ұлттық ойындармен айналысып көр.",
+book:"Жасыңа сәйкес қызықты кітап таңдап, күніне кемінде 20 минут оқып көр.",
+music:"Музыка тыңдап, домбыра немесе басқа музыкалық аспап туралы жаңа нәрсе үйрен.",
+creative:"Әңгіме жаз, сурет сал, қолөнер жаса немесе жаңа жоба ойлап тап.",
+social:"Отбасыңмен немесе достарыңмен бірге ойын ұйымдастыр және бірге пайдалы іс жаса."
+};
+
+document.getElementById("recommendation").innerHTML=
+"👤 Жасы: "+age+" жас<br><br>🤖 Жеке ұсыныс:<br>"+recommendations[interest];
+}
+
+function progress(){
+
+let checks=document.querySelectorAll(".taskCheck");
+let done=0;
+
+checks.forEach(c=>{
+if(c.checked) done++;
+});
+
+let percent=done/checks.length*100;
+
+document.getElementById("progressResult").innerHTML=
+"Орындалған тапсырмалар: "+done+"/"+checks.length+
+"<br>Прогресс: "+Math.round(percent)+"%";
+}
+
+function showAnswer(){
+document.getElementById("answer").innerHTML=
+"Бір қосқышты қосып біраз уақыт күт. Оны өшіріп, екінші қосқышты қос. Бөлмеге кіргенде: жанып тұрған шам — екінші қосқыш, жылы шам — бірінші қосқыш, суық әрі өшіп тұрған шам — үшінші қосқыш.";
+}
+
+</script>
+
+</body>
+</html>
